@@ -1,4 +1,4 @@
-# Complimentary - TryHackMe Writeup
+# 💻 Complimentary - TryHackMe Writeup
 ## 📋 Информация о машине
 - **Название:** Complimentary
 - **Сложность:** easy
